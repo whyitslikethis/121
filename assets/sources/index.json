@@ -1,0 +1,17 @@
+{
+  "name": "Pornavhd 站点仓库",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "pornavhd",
+      "name": "Pornavhd",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pornavhd.js",
+      "description": "演员索引、视频浏览与搜索",
+      "apiVersion": 2
+    }
+  ]
+}
